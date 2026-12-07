@@ -12,7 +12,7 @@ A modern, responsive healthcare website built using **React**, **React Router**,
 
 ## 📸 Preview
 
-![Website Screenshot](./Screenshot.png)
+![Website Screenshot](./Preview.png)
 
 ---
 
